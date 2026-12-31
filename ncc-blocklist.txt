@@ -1,11 +1,11 @@
 ! Title: NCC Blocklist
 ! Description: Ads, trackers and malware, as blocked by the Network Command Center author's own Pi-hole.
-! Merged from: StevenBlack hosts (MIT) (85,361), HaGeZi Pro (GPL-3.0) (242,395), plus 2 of our own.
+! Merged from: StevenBlack hosts (MIT) (85,361), HaGeZi Pro (GPL-3.0) (242,395), plus 9 of our own.
 ! Homepage: https://github.com/ollietech02/ncc-blocklist
 ! License: GPL-3.0 (HaGeZi's list is GPL-3.0; StevenBlack's is MIT). See README.md for credits.
 ! Format: ||domain^ blocks the domain and everything under it; a bare domain blocks just that name.
-! Entries: 295,285
-! Updated: 2026-12-31 04:55 UTC
+! Entries: 295,292
+! Updated: 2026-12-31 05:00 UTC
 
 ||0--4.com^
 ||0--d.com^
@@ -243063,6 +243063,9 @@ aashyamayro.com
 aavaprimetech.net
 aax-eu-dub.amazon.com
 aax-eu-retail-direct.amazon-adsystem.com
+aax-events-cell01-cf.us-east.ono.axp.amazon-adsystem.com
+aax-events-cell02-cf.us-east.3px.axp.amazon-adsystem.com
+aax-events-cell02-cf.us-west.3px.axp.amazon-adsystem.com
 aax-fe.amazon-adsystem.com
 aax-us-east-retail-direct.amazon-adsystem.com
 aax-us-east-retail-direct.amazon.com
@@ -248905,6 +248908,7 @@ cdn.listrakbi.com
 cdn.media-a.net
 cdn.mediavoice.com
 cdn.mercent.com
+cdn.mgln.ai
 cdn.mirror-codes.net
 cdn.mmtro.com
 cdn.mobify.com
@@ -269891,6 +269895,7 @@ tracking.1betternetwork.com
 tracking.3com.com
 tracking.adgoon.it
 tracking.arxibs01.com
+tracking.aws.judge.me
 tracking.badgeville.com
 tracking.batanga.com
 tracking.batanga.net
@@ -269918,6 +269923,7 @@ tracking.pennystockpicks.net
 tracking.pickyourplum.com
 tracking.publicidees.com
 tracking.scientific-meets.com
+tracking.sdk.kochava.com
 tracking.sledz-pl.live
 tracking.spiderbait.com
 tracking.stampready.net
@@ -271130,6 +271136,7 @@ urvstzf.bond
 urwebteam.weebly.com
 urwijnagrody.pl
 urzl.fr
+us-east-1.hightouch-events.com
 us-east-1.prod.pr.analytics.console.aws.a2z.com
 us-east-2.prod.pr.analytics.console.aws.a2z.com
 us-east.2-console-home.com
