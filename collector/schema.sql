@@ -1,0 +1,3 @@
+CREATE TABLE IF NOT EXISTS reports (domain TEXT NOT NULL, install TEXT NOT NULL, ts INTEGER NOT NULL, PRIMARY KEY (domain, install));
+CREATE TABLE IF NOT EXISTS installs (install TEXT PRIMARY KEY, last INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS reports_ts ON reports(ts);

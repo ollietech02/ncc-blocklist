@@ -26,7 +26,11 @@ blocks just that name.
 
 Network Command Center notices ads that get past the list (domains your devices looked up that well-known ad lists
 call ads) and adds them. Installs that choose to join send in only those domain names: no addresses, no device names,
-no browsing history.
+no browsing history. Each install is a random number, and the collector only keeps a hash of it.
+
+A domain from those reports is added only when at least 3 different installs sent it in the last 30 days **and** a
+well-known ad list (OISD, AdGuard DNS or HaGeZi Ultimate) agrees it's an ad. Payment, login, captcha and big services
+are never added this way. The collector is a small Cloudflare Worker: its code is in [`collector/`](collector/).
 
 Something blocked that shouldn't be? Open an issue with the domain name.
 
